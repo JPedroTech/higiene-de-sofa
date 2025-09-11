@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaShine - Higienização Premium de Estofados | Limpeza Profissional</title>
+    <meta name="description" content="Especialistas em higienização premium de estofados. Tecnologia avançada, produtos ecológicos e resultados garantidos. Solicite seu orçamento gratuito!">
+    <meta name="author" content="AquaShine">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="AquaShine - Higienização Premium de Estofados">
+    <meta property="og:description" content="Especialistas em higienização premium de estofados com tecnologia avançada e produtos ecológicos. Resultados garantidos!">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/1E3A8A/FFFFFF?text=AquaShine">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AquaShine - Higienização Premium de Estofados">
+    <meta name="twitter:description" content="Especialistas em higienização premium de estofados com tecnologia avançada e produtos ecológicos.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzFFM0E4QSIvPgo8cGF0aCBkPSJNOCAxNkMxMiAxNiAxNiAxMiAyMCAxNkMyNCAxNiAyOCAxMiAzMiAxNlYyNEMzMiAyNiAzMCAyOCAyOCAyOEg0QzIgMjggMCAyNiAwIDI0VjE2WiIgZmlsbD0iIzBFQTVFOSIvPgo8L3N2Zz4K">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+        <div class="logo">
+
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Nossos Serviços</a></li>
+                <li><a href="#before-after">Resultados</a></li>
+                <li><a href="#features">Escolha Certa</a></li>
+                <li><a href="#contact" class="btn btn-hero">Solicite um Orçamento</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    let lastScroll = 0;
+    const header = document.querySelector('.header');
+
+    if (!header) return; // Verifica se o header existe
+
+    window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset;
+
+        if (currentScroll > lastScroll && currentScroll > 50) {
+            // Rolando para baixo → esconde o header
+            header.classList.add('header-hidden');
+        } else {
+            // Rolando para cima → mostra o header
+            header.classList.remove('header-hidden');
+        }
+
+        lastScroll = currentScroll;
+    });
+});
+</script>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+ <a href="https://wa.me/5562999999999" class="whatsapp-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background">
+            <img src="hero-cleaning.jpg" alt="Professional upholstery cleaning service" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge premium-badge">
+                    <i data-lucide="sparkles"></i>
+                    Serviço  de Higienização
+                </div>
+                
+                <h1 class="hero-title">
+                    Higienização
+                    <span class="gradient-text"></span>
+                    de Estofados
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Tecnologia avançada e produtos especializados para devolver a vida aos seus estofados. 
+                    Limpeza profunda, proteção duradoura e resultados excepcionais.
+                </p>
+                
+                <div class="hero-main-image">
+  
+                <div class="trust-indicators">
+                    <div class="trust-item">
+                        <i data-lucide="shield-check"></i>
+                        <span>100% Seguro</span>
+                    </div>
+                    <div class="trust-item">
+                        <i data-lucide="clock"></i>
+                        <span>Secagem Rápida</span>
+                    </div>
+                    <div class="trust-item">
+                        <i data-lucide="sparkles"></i>
+                        <span>Resultado Garantido</span>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-hero" onclick="scrollToContact()">
+                        Solicitar Orçamento Gratuito
+                    </button>
+                    <button class="btn btn-gold" onclick="scrollToServices()">
+                        Ver Nossos Serviços
+                    </button>
+                </div>
+                
+                <p class="hero-info">
+                    Atendimento em toda a região • Orçamento sem compromisso
+                </p>
+            </div>
+        </div>
+        
+        <div class="floating-decoration decoration-1"></div>
+        <div class="floating-decoration decoration-2"></div>
+    
+      </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">Nossos Serviços</div>
+                <h2 class="section-title">
+                    Soluções Completas em
+                    <span class="gradient-text">Higienização</span>
+                </h2>
+                <p class="section-subtitle">
+                    Oferecemos serviços especializados para todos os tipos de estofados, 
+                    utilizando as melhores técnicas e produtos do mercado.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="sofa"></i>
+                    </div>
+                    <h3>Sofás e Poltronas</h3>
+                    <p>Limpeza profunda em sofás de todos os tipos de tecido, devolvendo a cor original e eliminando odores.</p>
+                    <ul class="service-features">
+                        <li>Tecidos delicados</li>
+                        <li>Remoção de manchas</li>
+                        <li>Proteção anti-manchas</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="armchair"></i>
+                    </div>
+                    <h3>Cadeiras e Puffs</h3>
+                    <p>Higienização completa de cadeiras estofadas, puffs e banquetas com cuidado especial.</p>
+                    <ul class="service-features">
+                        <li>Acabamento premium</li>
+                        <li>Secagem rápida</li>
+                        <li>Tratamento bactericida</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="car"></i>
+                    </div>
+                    <h3>Estofados Automotivos</h3>
+                    <p>Limpeza especializada para bancos de carros, garantindo higiene e conforto na direção.</p>
+                    <ul class="service-features">
+                        <li>Couro e tecido</li>
+                        <li>Eliminação de odores</li>
+                        <li>Proteção UV</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="shirt"></i>
+                    </div>
+                    <h3>Colchões e Almofadas</h3>
+                    <p>Higienização profunda de colchões e almofadas, eliminando ácaros e bactérias.</p>
+                    <ul class="service-features">
+                        <li>Anti-alérgico</li>
+                        <li>Secagem completa</li>
+                        <li>Proteção sanitária</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="droplets"></i>
+                    </div>
+                    <h3>Impermeabilização</h3>
+                    <p>Aplicação de proteção impermeabilizante para prolongar a vida útil dos estofados.</p>
+                    <ul class="service-features">
+                        <li>Proteção duradoura</li>
+                        <li>Produtos ecológicos</li>
+                        <li>Garantia extendida</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>Manutenção Preventiva</h3>
+                    <p>Planos de manutenção para manter seus estofados sempre impecáveis.</p>
+                    <ul class="service-features">
+                        <li>Visitas programadas</li>
+                        <li>Desconto especial</li>
+                        <li>Relatório de qualidade</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Section -->
+  <section id="before-after" class="before-after-section">
+    <div class="container">
+        <div class="section-header">
+            <div class="badge badge-aqua">Resultados Reais</div>
+            <h2 class="section-title">
+                Antes & Depois
+                <span class="gradient-text">Transformações Incríveis</span>
+            </h2>
+            <p class="section-subtitle">
+                Veja com seus próprios olhos o poder da nossa higienização premium. 
+                Resultados que falam por si só.
+            </p>
+        </div>
+
+        <div class="before-after-examples">
+            <!-- Card 1 -->
+            <div class="before-after-card">
+                <div class="before-after-images">
+                    <div class="image-container before">
+                        <img src="antes .jpg" alt="Antes da higienização - Sofá 3 Lugares" data-loaded="true">
+                        <div class="image-overlay"></div>
+                        <div class="image-label label-before">ANTES</div>
+                    </div>
+                    <div class="image-container after">
+                        <img src="depois.jpg" alt="Depois da higienização - Sofá 3 Lugares" data-loaded="true">
+                        <div class="image-overlay"></div>
+                        <div class="image-label label-after">DEPOIS</div>
+                    </div>
+                    <div class="divider">
+                        <i data-lucide="arrow-right"></i>
+                    </div>
+                </div>
+                <div class="before-after-content">
+                    <h3>Sofá 3 Lugares</h3>
+                    <p>Transformação completa de sofá com 5 anos de uso</p>
+                    <ul class="transformation-details">
+                        <li><i data-lucide="star"></i> Remoção total de manchas</li>
+                        <li><i data-lucide="star"></i> Eliminação de odores</li>
+                        <li><i data-lucide="star"></i> Proteção anti-manchas aplicada</li>
+                    </ul>
+                    <a href="https://wa.me/5511999999999?text=Olá!%20Tenho%20interesse%20no%20resultado%20do%20Sofá%203%20Lugares%20mostrado%20em%20seu%20site." 
+                       target="_blank" 
+                       class="btn btn-hero">
+                        Quero esse resultado
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="before-after-card">
+                <div class="before-after-images">
+                    <div class="image-container before">
+                        <img src="tapete antes .jpg" alt="Antes da higienização - Banco Automotivo" data-loaded="true">
+                        <div class="image-overlay"></div>
+                        <div class="image-label label-before">ANTES</div>
+                    </div>
+                    <div class="image-container after">
+                        <img src="tapete depois.jpg" alt="Depois da higienização - Banco Automotivo" data-loaded="true">
+                        <div class="image-overlay"></div>
+                        <div class="image-label label-after">DEPOIS</div>
+                    </div>
+                    <div class="divider">
+                        <i data-lucide="arrow-right"></i>
+                    </div>
+                </div>
+                <div class="before-after-content">
+                    <h3>Tapetes</h3>
+                    <p>Higienização profunda de tapetes</p>
+                    <ul class="transformation-details">
+                        <li><i data-lucide="star"></i> Remoção de pelos de animais</li>
+                        <li><i data-lucide="star"></i> Limpeza profunda</li>
+                        <li><i data-lucide="star"></i> Eliminação de odores e manchas</li>
+                    </ul>
+                    <a href="https://wa.me/5511999999999?text=Olá!%20Tenho%20interesse%20no%20resultado%20da%20Higienização%20de%20Tapetes%20mostrada%20em%20seu%20site." 
+                       target="_blank" 
+                       class="btn btn-hero">
+                        Quero esse resultado
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-cta">
+            <div class="guarantee-text">
+                <i data-lucide="star"></i>
+                <span>Resultados garantidos ou refazemos gratuitamente</span>
+                <i data-lucide="star"></i>
+            </div>
+            <button class="btn btn-gold">Ver mais transformações</button>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge badge-gold">Por que escolher a gente?</div>
+                <h2 class="section-title">
+                    Diferenciais que fazem
+                    <span class="gradient-text">a diferença</span>
+                </h2>
+                <p class="section-subtitle">
+                    Nossa expertise e dedicação garantem resultados excepcionais em cada serviço.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <h3>Experiência Premium</h3>
+                    <p>Mais de 10 anos especializados em higienização de estofados de luxo</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="check-circle"></i>
+                    </div>
+                    <h3>Produtos Ecológicos</h3>
+                    <p>Utilizamos apenas produtos biodegradáveis e seguros para sua família</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <h3>Secagem Rápida</h3>
+                    <p>Tecnologia avançada que reduz o tempo de secagem em até 70%</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3>Equipe Certificada</h3>
+                    <p>Profissionais treinados e certificados nas melhores técnicas do mercado</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="leaf"></i>
+                    </div>
+                    <h3>Processo Sustentável</h3>
+                    <p>Comprometidos com o meio ambiente em todos os nossos processos</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="phone"></i>
+                    </div>
+                    <h3>Atendimento 24/7</h3>
+                    <p>Suporte completo e atendimento de emergência quando você precisar</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Anos de experiência</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">Clientes satisfeitos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Taxa de aprovação</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24h</div>
+                    <div class="stat-label">Atendimento</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+   <section id="contact" class="cta-section">
+    <div class="container">
+        <div class="cta-grid">
+
+            <!-- FORMULÁRIO DE ORÇAMENTO -->
+            <div class="contact-form-container">
+                <div class="badge badge-gold">Orçamento Gratuito</div>
+                
+                <h2 class="cta-title">
+                    Solicite seu
+                    <span class="gradient-text">Orçamento Personalizado</span>
+                </h2>
+                
+                <p class="cta-subtitle">
+                    Receba uma avaliação profissional gratuita e descubra como podemos 
+                    transformar seus estofados.
+                </p>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Seu nome" required>
+                        <input type="tel" name="phone" placeholder="Seu telefone" required>
+                    </div>
+                    <input type="email" name="email" placeholder="Seu e-mail" required>
+                    <textarea name="message" placeholder="Descreva o que precisa ser higienizado (sofás, cadeiras, colchões, etc.)" required></textarea>
+                    
+                    <!-- Botão WhatsApp 100% clicável -->
+                    <a href="#" id="whatsappBtn" class="btn btn-hero btn-full">
+                        <i data-lucide="phone"></i>
+                        Solicitar Orçamento via WhatsApp
+                    </a>
+                    
+                    <p class="form-info">
+                        Responderemos em até 1 hora durante horário comercial
+                    </p>
+                </form>
+            </div>
+
+            <!-- INFORMAÇÕES DE CONTATO -->
+            <div class="contact-info-container">
+                <div class="contact-card">
+                    <h3>Fale Conosco Agora</h3>
+                    
+                    <div class="contact-methods">
+
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/5511999999999" target="_blank" class="contact-method">
+                            <div class="contact-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-primary">(11) 99999-9999</div>
+                                <div class="contact-secondary">WhatsApp disponível</div>
+                            </div>
+                        </a>
+                        
+                        <!-- E-mail -->
+             <a href="mailto:contato@aquashine.com" class="contact-method email-method">
+    <div class="contact-icon" style="pointer-events: none;">
+        <i data-lucide="mail"></i>
+    </div>
+    <div class="contact-details" style="pointer-events: none;">
+        <div class="contact-primary">contato@aquashine.com</div>
+        <div class="contact-secondary">Resposta em até 2h</div>
+    </div>
+</a>
+
+                        
+                        <!-- Horário / Agendamento -->
+                        <a href="agendamento.html" class="contact-method">
+                            <div class="contact-icon">
+                                <i data-lucide="clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-primary">Seg à Sex: 8h às 18h</div>
+                                <div class="contact-secondary">Sáb: 8h às 14h</div>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="guarantee-card">
+                    <div class="guarantee-icon">
+                        <i data-lucide="star"></i>
+                    </div>
+                    <h3>Garantia de Satisfação</h3>
+                    <p>Se não ficar 100% satisfeito, refazemos o serviço gratuitamente.</p>
+                </div>
+
+                <div class="quick-benefits">
+                    <div class="benefit-item">
+                        <div class="benefit-number">24h</div>
+                        <div class="benefit-label">Secagem rápida</div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-number">100%</div>
+                        <div class="benefit-label">Produtos seguros</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+    // Inicializa ícones Lucide
+    lucide.replace();
+
+    // Botão WhatsApp funcional (pega dados do formulário)
+    document.getElementById('whatsappBtn').addEventListener('click', function(e) {
+        e.preventDefault();
+        const name = document.querySelector('input[name="name"]').value.trim();
+        const phone = document.querySelector('input[name="phone"]').value.trim();
+        const email = document.querySelector('input[name="email"]').value.trim();
+        const message = document.querySelector('textarea[name="message"]').value.trim();
+
+        if(!name || !phone || !email || !message){
+            alert('Por favor, preencha todos os campos antes de enviar.');
+            return;
+        }
+
+        const text = `Olá, meu nome é ${name}. Meu telefone é ${phone} e e-mail ${email}. Preciso do seguinte serviço: ${message}`;
+        const url = `https://wa.me/5511999999999?text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank');
+    });
+</script>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-company">
+                    <h3>AquaShine</h3>
+                    <div class="badge">Premium Cleaning</div>
+                    <p>Especialistas em higienização premium de estofados, oferecendo qualidade excepcional e resultados duradouros.</p>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-services">
+                    <h4>Nossos Serviços</h4>
+                    <ul>
+                        <li><a href="#services">Sofás e Poltronas</a></li>
+                        <li><a href="#services">Cadeiras Estofadas</a></li>
+                        <li><a href="#services">Estofados Automotivos</a></li>
+                        <li><a href="#services">Colchões e Almofadas</a></li>
+                        <li><a href="#services">Impermeabilização</a></li>
+                        <li><a href="#services">Manutenção Preventiva</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+    <h4>Contato</h4>
+    
+    <!-- Telefone/WhatsApp -->
+    <div class="footer-contact-item">
+        <i data-lucide="phone"></i>
+        <div>
+            <a href="tel:+5511999999999" class="contact-link">(11) 99999-9999</a>
+            <a href="https://wa.me/5511999999999" target="_blank" class="contact-link">WhatsApp disponível</a>
+        </div>
+    </div>
+    
+    
+    <!-- Endereço -->
+    <div class="footer-contact-item">
+        <i data-lucide="map-pin"></i>
+        <div>
+            <div>Goiânia GO</div>
+            <div>Atendemos toda a região</div>
+        </div>
+    </div>
+</div>
+
+<div class="footer-hours">
+    <h4>Atendimento</h4>
+    
+    <!-- Horário comercial -->
+    <div class="business-hours">
+        <div class="hours-title">Horário Comercial</div>
+        <div>Segunda à Sexta: 8h às 18h</div>
+        <div>Sábado: 8h às 14h</div>
+    </div>
+    
+    <!-- Garantia -->
+    <div class="footer-guarantee">
+        <i data-lucide="star"></i>
+        <div>
+            <div class="guarantee-title">Garantia Total</div>
+            <div>100% de satisfação garantida ou refazemos o serviço</div>
+        </div>
+    </div>
+
+
+<script>
+    // Função de rolagem suave
+    function scrollToContact() {
+        const contactSection = document.getElementById('contact');
+        if(contactSection) {
+            contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+</script>
+
+  <footer class="footer">
+  <div class="footer-bottom">
+    <span class="footer-copyright">
+      © 2025 Higienização
+    </span>
+    <nav class="footer-links">
+      <a href="#">Privacidade</a>
+      <a href="#">Termos</a>
+    </nav>
+  </div>
+</footer>
+
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Funções para rolagem suave dos botões
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function scrollToServices() {
+            document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
